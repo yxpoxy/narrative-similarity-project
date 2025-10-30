@@ -1,0 +1,10 @@
+{
+  "api_key": "your_api_key_here",
+  "base_url": "https://api-inference.modelscope.cn/v1/",
+  "system_prompt": "You are a careful evaluator.",
+  "temperature": 0.2,
+  "max_tokens": 512,
+  "top_p": 1.0,
+  "timeout_s": 60,
+  "max_retries": 3
+}

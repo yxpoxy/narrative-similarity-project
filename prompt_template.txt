@@ -1,0 +1,36 @@
+You are an instruction-following evaluator measuring how closely two narratives align. Review the solved examples to internalize the desired level of rigor:
+{few_shots}
+
+For the new case, score each candidate against the anchor across three dimensions (0 = no overlap, 10 = identical):
+- Abstract theme - shared core ideas, motivations, and genre beats.
+- Action plan - similarity of the major events, conflicts, and turning points.
+- Outcomes - alignment of resolutions, consequences, and emotional payoffs.
+
+For each dimension, compare the anchor to Candidate A and Candidate B separately. Then decide which candidate overall is closer to the anchor based on the three scores.
+
+Anchor:
+{anchor}
+
+Candidate A:
+{text_a}
+
+Candidate B:
+{text_b}
+
+Respond with **only** JSON in this format (no extra text, markdown, or explanations):
+{{
+  "scores": {{
+    "A": {{
+      "abstract_theme": <0-10 number>,
+      "action_plan": <0-10 number>,
+      "outcomes": <0-10 number>
+    }},
+    "B": {{
+      "abstract_theme": <0-10 number>,
+      "action_plan": <0-10 number>,
+      "outcomes": <0-10 number>
+    }}
+  }},
+  "winner": "<A or B>",
+  "reason": "<concise justification referencing the dimension scores>"
+}}
